@@ -1,0 +1,57 @@
+# =========================================================================
+# ARCHIVOS DE CONFIGURACIÓN LOCAL Y CREDENCIALES (SEGURIDAD DE LA RÚBRICA)
+# =========================================================================
+.env
+.env.local
+.env.*.local
+config.json
+*.pem
+*.key
+
+# =========================================================================
+# LOTE DE DATOS PESADOS Y EXTENSIONES OPERACIONALES (EVITA ARCHIVOS GIGANTES)
+# =========================================================================
+data/
+*.csv
+*.xlsx
+*.json
+*.pkl
+*.pickle
+
+# =========================================================================
+# TEMPORALES, ARCHIVOS DE SCRIPTING Y COMPILADOS DE PYTHON
+# =========================================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================================================================
+# ARCHIVOS INTERNOS Y VOLÚMENES OCULTOS DE APACHE AIRFLOW
+# =========================================================================
+.airflow_db/
+logs/
+airflow-webserver.pid
+airflow-worker.pid
+airflow-scheduler.pid
+airflow.cfg
+airflow.db
+
+# =========================================================================
+# ARCHIVOS DEL SISTEMA OPERATIVO Y LOGS DE CONTENEDORES
+# =========================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+docker-compose.override.yml
